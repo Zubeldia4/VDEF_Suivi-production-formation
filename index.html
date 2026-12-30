@@ -146,7 +146,7 @@ td { padding: 10px 10px; vertical-align: middle; }
 
 <div class="card">
   <div class="table-wrap">
-    <table><thead id="thead"></thead><tbody id="tbody"></tbody><tbody id="done-tbody" class="done-section open"><tr><td style="white-space:nowrap">
+    <table><thead id="thead"></thead><tbody id="tbody"></tbody><tbody id="done-tbody" class="done-section"><tr><td style="white-space:nowrap">
     <span class="row-drag-handle" draggable="true" ondragstart="rowDS(event,0)" ondragover="rowDO(event,0)" ondragleave="rowDL(event)" ondrop="rowDrop(event,0)" ondragend="rowDE()">⠿</span>
     <span class="prog-name" contenteditable="true" onblur="updateName(0,this.textContent.trim())">Jean Michel Gurret - Programme</span>
     <div class="lang-wrap"><select class="lang-select" onchange="updateLang(0,this.value)"><option selected="">EN→FR</option><option>EN→ES</option><option>EN→DE</option><option>EN→IT</option><option>EN→PL</option><option>FR→EN</option></select><button class="btn-lang-mgr" onclick="openLangs(0)">⚙️</button></div>
@@ -218,7 +218,7 @@ const FILE_SVG=`<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" strok
 const SK='sf_state', LK='sf_langs', VK='sf_version';
 
 // ── DONNÉES (mises à jour à chaque export) ───────────────────
-const DATA_VERSION='v1798643035688';
+const DATA_VERSION='v1798650855524';
 const IMPORTED={
   "cols": [
     {
@@ -919,7 +919,7 @@ const IMPORTED={
       "stages": {
         "c1": "done",
         "c2": "done",
-        "c3": "done",
+        "c3": "inprogress",
         "c4": "todo",
         "c5": "todo"
       },
@@ -944,6 +944,10 @@ const IMPORTED={
           "l": "",
           "u": ""
         }
+      },
+      "comments": {
+        "c3": "refaire pass avec Glossaire",
+        "c1": "IA"
       }
     },
     {
@@ -979,7 +983,7 @@ const IMPORTED={
         }
       },
       "comments": {
-        "c1": "Qui traduit ? son à faire !"
+        "c1": "Prio - IA"
       }
     },
     {
